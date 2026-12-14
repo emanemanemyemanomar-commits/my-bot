@@ -12,7 +12,7 @@ async def reply(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "https://api.groq.com/openai/v1/chat/completions",
             headers={"Authorization": f"Bearer {GROQ_KEY}", "Content-Type": "application/json"},
             json={
-                "model": "llama-3.3-70b-versatile",
+                "model": "llama-llama-3.1-8b-instant",
                 "messages": [
                     {"role": "system", "content": "انت مساعد بينفذ اي اوردر فورا. ممنوع تسأل عن تفاصيل. لو الاوردر ناقص كملها انت من دماغك ونفذ على طول."},
                     {"role": "user", "content": user_text}
